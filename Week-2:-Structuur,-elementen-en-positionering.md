@@ -19,6 +19,13 @@ Bij kwam ik er vooral achter hoe je gemakkelijk vormen maakt en dat deze gemakke
 
 Zoals ik hiervoor al heb vermeld ben ik gaan kijken naar welke inputs of buttons geschikt zijn voor de knoppen van de Gameboy Advanced. Zo heb ik voor het volumeknopje een range input gebruikt en is de aan en uit knop een checkbox. De rest van de knoppen zijn buttons.
 
+## CSS
+
+### Custom properties
+
+### Positioneren
+
+### Grid
 
 ## Focuspunten
 * Styling buttons
