@@ -32,11 +32,6 @@ Ik had al eerder gewerkt met custom properties, maar moest er wel weer even in k
 Voor het positioneren van alle buttons die op de Gameboy zitten heb ik zoals ik net als zei voornamelijk `position: absolute;` gebruikt en ben ik met `top, bottom, left en right` de buttons gaan plaatsen waar ze horen te staan.
 <img width="498" alt="Scherm­afbeelding 2024-03-19 om 18 23 12" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/434a8955-121e-4f26-83e7-2972a7bac83b">
 
-### Grid
-Voor het kruisje van de controller heb ik een deel van de code van Sanne gebruikt. Tijdens het voortgangsgesprek dat we hebben heeft hij laten zien hoe dat moest en dit ben ik vervolgens gaan gebruiken voor mijn eigen ontwerp.
-<img width="367" alt="Scherm­afbeelding 2024-03-15 om 14 00 47" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/f3ed4c02-d2e5-47a8-b1d1-45b16ab8f885">
-
-
 ## Focuspunten
 * Styling buttons
 * Has()
