@@ -4,6 +4,7 @@ Deze week stond in het teken van het afmaken van het product. We kregen nog wel 
 ## CSS
 
 ### Nesting
+Nesten iets wat ik heel snel heb geleerd en eigenlijk best wel makkelijk te gebruiken is. Overigens werd ik door Sanne wel gewaarschuwd om dat dat niet oneindig te doen. Daarom heb ik het gelaten bij `::before` & `::after` om te nesten moet je eigenlijk heel simpel binnen de css van een element enkel het & teken neerzetten met daarachter hetgeen dat je in het andere element wilt nesten. 
 
 <img width="474" alt="Scherm­afbeelding 2024-03-20 om 00 04 50" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/e8bf6384-276a-4e09-8ee1-fb90504f3d41">
 
@@ -22,6 +23,7 @@ Deze week stond in het teken van het afmaken van het product. We kregen nog wel 
 <img width="580" alt="Scherm­afbeelding 2024-03-20 om 00 06 15" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/beff5c11-72a4-4b63-a7a2-afb01f23469a">
 
 ## Wat heb ik geleerd?
+Deze week heb ik geleerd dat ik eigenlijk meer kan dan ik daadwerkelijk van tevoren denk. Ik heb deze week om CSS te nesten en dat dat eigenlijk heel makkelijk is. 
 
 ## Bronnen
 * https://sinds1971.nl/spelenmetcss/2022-feb/stephan/index.html
