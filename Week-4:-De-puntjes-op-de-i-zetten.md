@@ -1,8 +1,8 @@
 # Van style queries en interacties tot aan nesting
 Deze week stond in het teken van het afmaken van het product. We kregen nog wel een leuk hoorcollege van Nina wat me wel inspireerde. Voor de rest had ik geen lezingen gepland om mij vol op het eindproduct te focussen. Wat ik nog moest doen was verschillende thema's aansnijden met het ontwerp, uiteindelijk ben ik gegaan voor nesting en style queries. Daarnaast moest het product nog interactief zijn als het control panel wordt bediend. 
 
-<img width="494" alt="Scherm­afbeelding 2024-03-20 om 00 18 00" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/79f65324-bf93-4ed1-9b8c-9d7dbf8adf1e">
-<img width="496" alt="Scherm­afbeelding 2024-03-20 om 00 17 49" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/baf91233-140a-4713-8da1-61bd4e3c83b0">
+<img width="394" alt="Scherm­afbeelding 2024-03-20 om 00 18 00" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/79f65324-bf93-4ed1-9b8c-9d7dbf8adf1e">
+<img width="396" alt="Scherm­afbeelding 2024-03-20 om 00 17 49" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/baf91233-140a-4713-8da1-61bd4e3c83b0">
 
 ## CSS
 
