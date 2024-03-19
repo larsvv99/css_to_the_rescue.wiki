@@ -40,6 +40,3 @@ Voor het positioneren van alle buttons die op de Gameboy zitten heb ik zoals ik 
 
 ## Wat heb ik geleerd
 Wat ik deze week allemaal geleerd is allereerst weten hoe te beginnen met dit project. Ik wist in eerste instantie niet waar te beginnen eerlijk gezegd. Nadat ik de eerste twee lezingen had gehad, wist hoe ik moest beginnen dat was heel fijn. Ik heb geleerd hoe krachtig has() wel niet is en dat je het kan vergelijken met if statements. Ook heb ik voor het eerst veel gewerkt met  `position: absolute;` dus daar heb ik ook stappen gemaakt. Ook het nadenken over welke HTML elementen het best tot zijn recht komen in het ontwerp is iets waar ik voor het eerst echt goed bij stil heb gestaan en wat mij later uiteindelijk wel geholpen heeft.
-
-## Bronnen
-* https://codepen.io/shooft/pen/BaEabXy
