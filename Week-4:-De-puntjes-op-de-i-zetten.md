@@ -1,1 +1,1 @@
-# Van style queries en nesting tot aan interacties
+# Van style queries en interacties tot aan nesting
