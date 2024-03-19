@@ -6,6 +6,7 @@ Hoewel ik niet echt met 3D elementen werk, ben ik wel aan de slag gegaan met de 
 ## Lezingen
 
 ### 3D-animations
+Ik heb best wel veel geleerd van deze lezing, alleen ben uiteindelijk toch niet van plan het te gebruiken door gebrek aan tijd en de dingen die ik nog moet doen. Het 3D maken van de Gameboy is niet mijn grootste prioriteit van dit project. Toch was het wel fijn om te zien hoe je 3D elementen kan maken en animeren.
 
 ## CSS
 
@@ -14,8 +15,18 @@ Voor het kruisje van de controller heb ik een deel van de code van Sanne gebruik
 
 <img width="367" alt="Scherm­afbeelding 2024-03-15 om 14 00 47" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/f3ed4c02-d2e5-47a8-b1d1-45b16ab8f885">
 
+### Has()
+
+### Shadows
+
+## Focuspunten
+* Has()
+* Animated gradient text
+* Feedback buttons
+* Interactie
+
 ## Wat heb ik geleerd?
-Wat ik deze week geleerd heb is voornamelijk om structuur te creëren door middel van drop shadows, box shadows en linear-gradients. Ook heb ik geleerd dat je met box shadows `inset` kan gebruiken om een schaduw aan de binnenkant van een element te plaatsen.
+Wat ik deze week geleerd heb is voornamelijk om structuur te creëren door middel van drop shadows, box shadows en linear-gradients. Ook heb ik geleerd dat je met box shadows `inset` kan gebruiken om een schaduw aan de binnenkant van een element te plaatsen. Ook ben ik voor het eerst `has()` gaan gebruiken voor het aanzetten van het scherm en lichtje aan de zijkant.
 
 ## Bronnen
 * https://codepen.io/shooft/pen/BaEabXy
