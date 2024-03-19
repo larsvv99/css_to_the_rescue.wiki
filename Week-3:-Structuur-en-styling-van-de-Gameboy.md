@@ -1,7 +1,7 @@
 # Van 2D naar 3D
 Hoewel ik niet echt met 3D elementen werk, ben ik wel aan de slag gegaan met de styling van de Gameboy Advance en om deze zo goed mogelijk 3D te laten lijken. Hiervoor heb ik veel gebruik gemaakt van verschillende soorten shadows. Ook heb ik een begin gemaakt met het maken van de animatie voor de Gameboy.
 
-<img width="300" alt="Scherm­afbeelding 2024-03-19 om 18 50 11" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/351ea6b0-5499-4550-95e1-9678cc572322"> <img width="602" alt="Scherm­afbeelding 2024-03-19 om 23 46 34" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/b598581d-e0a1-4811-beda-6a0344978b47">
+<img width="300" alt="Scherm­afbeelding 2024-03-19 om 18 50 11" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/351ea6b0-5499-4550-95e1-9678cc572322"> <img width="502" alt="Scherm­afbeelding 2024-03-19 om 23 46 34" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/b598581d-e0a1-4811-beda-6a0344978b47">
 
 ## Lezingen
 
@@ -31,6 +31,7 @@ Ook ben ik samen met Roel gaan zitten over de typografie hij adviseerde mij hier
 
 ### Animaties
 Daarnaast heeft Roel mij ook op weg geholpen met het maken van de animatie. Hij liet me zien dat er websites zijn die voor jou gemakkelijk een animatie in code geven. Hierin liet hij mij ook een filter zien die in eerste instantie goed werkte, maar er uiteindelijk voor zorgde dat de tekst niet meer zichtbaar was. De animatie ben ik uiteindelijk verder zelf gaan animeren zodat het op het origineel lijkt.
+
 <img width="427" alt="Scherm­afbeelding 2024-03-19 om 23 51 07" src="https://github.com/larsvv99/css_to_the_rescue/assets/112852815/665e17df-5c70-479e-9a8a-13c1125b4ef1">
 
 
